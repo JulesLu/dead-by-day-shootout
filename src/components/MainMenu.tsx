@@ -9,10 +9,10 @@ const MainMenu = ({ onNavigate }: MainMenuProps) => {
     <div className="flex flex-col items-center justify-center flex-1 px-8 animate-slide-up">
       <div className="mb-12 text-center">
         <h1 className="font-display text-6xl font-bold uppercase tracking-[0.15em] text-primary text-shadow-blood animate-flicker">
-          Dead Rails
+          Dead by Day
         </h1>
         <p className="mt-2 font-body text-sm tracking-[0.3em] uppercase text-muted-foreground">
-          No Mercy. No Stops.
+          Shootout
         </p>
         <div className="mt-4 h-px w-48 mx-auto bg-gradient-to-r from-transparent via-blood to-transparent" />
       </div>
