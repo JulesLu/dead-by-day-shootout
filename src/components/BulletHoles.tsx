@@ -1,16 +1,16 @@
 const BulletHoles = () => {
   // Fixed positions for bullet holes scattered across the screen
   const holes = [
-    { top: '8%', left: '12%', size: 10 },
-    { top: '15%', right: '8%', size: 8 },
-    { top: '35%', left: '5%', size: 12 },
-    { top: '52%', right: '10%', size: 9 },
-    { top: '68%', left: '88%', size: 11 },
-    { top: '78%', left: '7%', size: 7 },
-    { top: '42%', right: '4%', size: 6 },
-    { top: '88%', right: '15%', size: 10 },
-    { top: '22%', left: '92%', size: 8 },
-    { top: '60%', left: '3%', size: 9 },
+    { top: '8%', left: '12%', size: 14 },
+    { top: '15%', right: '8%', size: 12 },
+    { top: '35%', left: '5%', size: 16 },
+    { top: '52%', right: '10%', size: 13 },
+    { top: '68%', left: '88%', size: 15 },
+    { top: '78%', left: '7%', size: 11 },
+    { top: '42%', right: '4%', size: 10 },
+    { top: '88%', right: '15%', size: 14 },
+    { top: '22%', left: '92%', size: 12 },
+    { top: '60%', left: '3%', size: 13 },
   ];
 
   const splatters = [
