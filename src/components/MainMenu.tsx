@@ -31,7 +31,7 @@ const MainMenu = ({ onNavigate }: MainMenuProps) => {
 
       <div className="mt-16 text-center">
         <p className="text-xs text-muted-foreground/50 tracking-widest uppercase">
-          Survive the line
+          Survive the night
         </p>
       </div>
     </div>
