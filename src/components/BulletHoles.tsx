@@ -1,5 +1,4 @@
 const BulletHoles = () => {
-  // Fixed positions for bullet holes scattered across the screen
   const holes = [
     { top: '8%', left: '12%', size: 14 },
     { top: '15%', right: '8%', size: 12 },
@@ -19,6 +18,18 @@ const BulletHoles = () => {
     { top: '51%', right: '8%', width: 30, height: 35, rotate: 45 },
     { top: '77%', left: '5%', width: 25, height: 30, rotate: -30 },
     { top: '87%', right: '13%', width: 35, height: 22, rotate: 10 },
+  ];
+
+  // Blood drips originating from bullet holes
+  const drips = [
+    { top: '9%', left: '12%', height: 45, delay: 0.5, duration: 5 },
+    { top: '16%', right: '8.2%', height: 60, delay: 1.2, duration: 6 },
+    { top: '36%', left: '5.3%', height: 70, delay: 0, duration: 4.5 },
+    { top: '53%', right: '10.2%', height: 55, delay: 2, duration: 5.5 },
+    { top: '69%', left: '88.3%', height: 40, delay: 1.5, duration: 4 },
+    { top: '79%', left: '7.2%', height: 35, delay: 0.8, duration: 5 },
+    { top: '36.5%', left: '5.6%', height: 50, delay: 3, duration: 6.5 },
+    { top: '53.5%', right: '9.8%', height: 38, delay: 4, duration: 5 },
   ];
 
   return (
@@ -47,6 +58,20 @@ const BulletHoles = () => {
             width: s.width,
             height: s.height,
             transform: `rotate(${s.rotate}deg)`,
+          }}
+        />
+      ))}
+      {drips.map((d, i) => (
+        <div
+          key={`drip-${i}`}
+          className="blood-drip"
+          style={{
+            top: d.top,
+            left: d.left,
+            right: (d as any).right,
+            height: d.height,
+            animationDelay: `${d.delay}s`,
+            animationDuration: `${d.duration}s`,
           }}
         />
       ))}
