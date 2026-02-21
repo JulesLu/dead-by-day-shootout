@@ -58,6 +58,7 @@ export default {
         blood: {
           DEFAULT: "hsl(var(--blood))",
           glow: "hsl(var(--blood-glow))",
+          dark: "hsl(var(--blood-dark))",
         },
         rust: "hsl(var(--rust))",
         metal: {
