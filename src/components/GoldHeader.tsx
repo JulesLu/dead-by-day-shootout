@@ -6,7 +6,7 @@ const GoldHeader = () => {
   return (
     <div className="flex items-center justify-between px-4 py-3 metal-surface border-b border-metal-light">
       <div className="font-display text-lg tracking-widest uppercase text-muted-foreground">
-        Dead Rails
+        Dead by Day
       </div>
       <div className="flex items-center gap-2 bg-background/50 px-3 py-1 rounded border border-metal-light">
         <span className="text-lg">🪙</span>
