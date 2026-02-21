@@ -1,4 +1,5 @@
 import { useGameStore } from '@/store/gameStore';
+import goldCoin from '@/assets/gold-coin.png';
 
 const GoldHeader = () => {
   const gold = useGameStore((s) => s.gold);
@@ -9,7 +10,7 @@ const GoldHeader = () => {
         Dead by Day
       </div>
       <div className="flex items-center gap-2 bg-background/50 px-3 py-1 rounded border border-metal-light">
-        <span className="text-lg">🪙</span>
+        <img src={goldCoin} alt="Gold" className="w-6 h-6 object-contain" />
         <span className="font-display text-xl font-bold text-gold text-shadow-gold">
           {gold.toLocaleString()}
         </span>
